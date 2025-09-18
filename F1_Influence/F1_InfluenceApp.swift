@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct F1_InfluenceApp: App {
+    @StateObject private var themeViewModel = ThemeViewModel()
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
+                .environmentObject(themeViewModel)
+                .preferredColorScheme(themeViewModel.selectedTheme.colorScheme)
         }
     }
 }
