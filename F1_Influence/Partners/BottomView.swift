@@ -173,5 +173,6 @@ struct BottomView: View {
 
 #Preview {
     BottomView()
+        .environmentObject(ThemeViewModel())
 }
 
